@@ -1,0 +1,151 @@
+ticket_id,created_at,resolved_at,category,priority,status,agent,customer_rating,sla_hours,resolution_hours
+TKT-0001,2026-03-12 13:00:00,2026-03-12 14:48:00,Other,Critical,Resolved,Ishaan,4,4,1.8
+TKT-0002,2026-05-23 18:00:00,2026-05-23 21:06:00,Email,High,Resolved,Aarav,2,8,3.1
+TKT-0003,2026-02-07 12:00:00,2026-02-07 16:24:00,Access,Medium,Resolved,Ishaan,5,24,4.4
+TKT-0004,2026-04-18 17:00:00,2026-04-18 22:42:00,Network,Low,Resolved,Aarav,3,48,5.7
+TKT-0005,2026-01-02 11:00:00,2026-01-02 18:00:00,Software,Critical,Resolved,Ishaan,1,4,7.0
+TKT-0006,2026-03-13 16:00:00,2026-03-14 00:18:00,Hardware,High,Resolved,Aarav,4,8,8.3
+TKT-0007,2026-05-24 10:00:00,2026-05-24 19:36:00,Hardware,Medium,Resolved,Ishaan,,24,9.6
+TKT-0008,2026-02-08 15:00:00,2026-02-09 01:54:00,Other,Low,Resolved,Aarav,5,48,10.9
+TKT-0009,2026-04-19 09:00:00,2026-04-19 21:12:00,Email,Low,Resolved,Ishaan,3,48,12.2
+TKT-0010,2026-01-03 14:00:00,2026-01-04 03:30:00,Access,Critical,Resolved,Aarav,1,4,13.5
+TKT-0011,2026-03-14 08:00:00,2026-03-14 22:48:00,Network,High,Resolved,Kabir,4,8,14.8
+TKT-0012,2026-05-25 13:00:00,2026-05-26 05:06:00,Software,Medium,Resolved,Ananya,2,24,16.1
+TKT-0013,2026-02-09 18:00:00,2026-02-10 11:24:00,Hardware,Low,Resolved,Kabir,5,48,17.4
+TKT-0014,2026-04-20 12:00:00,2026-04-21 06:42:00,Hardware,Critical,Resolved,Ananya,,4,18.7
+TKT-0015,2026-01-04 17:00:00,2026-01-05 13:00:00,Other,High,Resolved,Kabir,1,8,20.0
+TKT-0016,2026-03-15 11:00:00,2026-03-16 08:18:00,Email,Medium,Resolved,Ananya,4,24,21.3
+TKT-0017,2026-05-26 16:00:00,2026-05-27 14:36:00,Access,Low,Resolved,Kabir,2,48,22.6
+TKT-0018,2026-02-10 10:00:00,2026-02-11 09:54:00,Network,Low,Resolved,Ananya,5,48,23.9
+TKT-0019,2026-04-21 15:00:00,2026-04-21 16:12:00,Software,Critical,Resolved,Kabir,3,4,1.2
+TKT-0020,2026-01-05 09:00:00,2026-01-05 11:30:00,Hardware,High,Resolved,Ananya,1,8,2.5
+TKT-0021,2026-03-16 14:00:00,2026-03-16 17:48:00,Hardware,Medium,Resolved,Kabir,,24,3.8
+TKT-0022,2026-05-27 08:00:00,2026-05-27 13:06:00,Other,Low,Resolved,Diya,2,48,5.1
+TKT-0023,2026-02-11 13:00:00,2026-02-11 19:24:00,Email,Critical,Resolved,Meera,5,4,6.4
+TKT-0024,2026-04-22 18:00:00,2026-04-23 01:42:00,Access,High,Resolved,Diya,3,8,7.7
+TKT-0025,2026-01-06 12:00:00,2026-01-06 21:00:00,Network,Medium,Resolved,Meera,1,24,9.0
+TKT-0026,2026-03-17 17:00:00,2026-03-18 03:18:00,Software,Low,Resolved,Diya,4,48,10.3
+TKT-0027,2026-05-01 11:00:00,2026-05-01 22:36:00,Hardware,Low,Resolved,Meera,2,48,11.6
+TKT-0028,2026-02-12 16:00:00,2026-02-13 04:54:00,Hardware,Critical,Resolved,Diya,,4,12.9
+TKT-0029,2026-04-23 10:00:00,2026-04-24 00:12:00,Other,High,Resolved,Meera,3,8,14.2
+TKT-0030,2026-01-07 15:00:00,2026-01-08 06:30:00,Email,Medium,Resolved,Diya,1,24,15.5
+TKT-0031,2026-03-18 09:00:00,2026-03-19 01:48:00,Access,Low,Resolved,Meera,4,48,16.8
+TKT-0032,2026-05-02 14:00:00,2026-05-03 08:06:00,Network,Critical,Resolved,Diya,2,4,18.1
+TKT-0033,2026-02-13 08:00:00,2026-02-14 03:24:00,Software,High,Resolved,Aarav,5,8,19.4
+TKT-0034,2026-04-24 13:00:00,2026-04-25 09:42:00,Hardware,Medium,Resolved,Ishaan,3,24,20.7
+TKT-0035,2026-01-08 18:00:00,2026-01-09 16:00:00,Hardware,Low,Resolved,Aarav,,48,22.0
+TKT-0036,2026-03-19 12:00:00,2026-03-20 11:18:00,Other,Low,Resolved,Ishaan,4,48,23.3
+TKT-0037,2026-05-03 17:00:00,2026-05-03 17:36:00,Email,Critical,Resolved,Aarav,2,4,0.6
+TKT-0038,2026-02-14 11:00:00,2026-02-14 12:54:00,Access,High,Resolved,Ishaan,5,8,1.9
+TKT-0039,2026-04-25 16:00:00,2026-04-25 19:12:00,Network,Medium,Resolved,Aarav,3,24,3.2
+TKT-0040,2026-01-09 10:00:00,2026-01-09 14:30:00,Software,Low,Resolved,Ishaan,1,48,4.5
+TKT-0041,2026-03-20 15:00:00,2026-03-20 20:48:00,Hardware,Critical,Resolved,Aarav,4,4,5.8
+TKT-0042,2026-05-04 09:00:00,2026-05-04 16:06:00,Hardware,High,Resolved,Ishaan,,8,7.1
+TKT-0043,2026-02-15 14:00:00,2026-02-15 22:24:00,Other,Medium,Resolved,Aarav,5,24,8.4
+TKT-0044,2026-04-26 08:00:00,2026-04-26 17:42:00,Email,Low,Resolved,Kabir,3,48,9.7
+TKT-0045,2026-01-10 13:00:00,2026-01-11 00:00:00,Access,Low,Resolved,Ananya,1,48,11.0
+TKT-0046,2026-03-21 18:00:00,2026-03-22 06:18:00,Network,Critical,Resolved,Kabir,4,4,12.3
+TKT-0047,2026-05-05 12:00:00,2026-05-06 01:36:00,Software,High,Resolved,Ananya,2,8,13.6
+TKT-0048,2026-02-16 17:00:00,2026-02-17 07:54:00,Hardware,Medium,Resolved,Kabir,5,24,14.9
+TKT-0049,2026-04-27 11:00:00,2026-04-28 03:12:00,Hardware,Low,Resolved,Ananya,,48,16.2
+TKT-0050,2026-01-11 16:00:00,2026-01-12 09:30:00,Other,Critical,Resolved,Kabir,1,4,17.5
+TKT-0051,2026-03-22 10:00:00,2026-03-23 04:48:00,Email,High,Resolved,Ananya,4,8,18.8
+TKT-0052,2026-05-06 15:00:00,2026-05-07 11:06:00,Access,Medium,Resolved,Kabir,2,24,20.1
+TKT-0053,2026-02-17 09:00:00,2026-02-18 06:24:00,Network,Low,Resolved,Ananya,5,48,21.4
+TKT-0054,2026-04-01 14:00:00,2026-04-02 12:42:00,Software,Low,Resolved,Kabir,3,48,22.7
+TKT-0055,2026-01-12 08:00:00,2026-01-13 08:00:00,Hardware,Critical,Resolved,Diya,1,4,24.0
+TKT-0056,2026-03-23 13:00:00,2026-03-23 14:18:00,Hardware,High,Resolved,Meera,,8,1.3
+TKT-0057,2026-05-07 18:00:00,2026-05-07 20:36:00,Other,Medium,Resolved,Diya,2,24,2.6
+TKT-0058,2026-02-18 12:00:00,2026-02-18 15:54:00,Email,Low,Resolved,Meera,5,48,3.9
+TKT-0059,2026-04-02 17:00:00,2026-04-02 22:12:00,Access,Critical,Resolved,Diya,3,4,5.2
+TKT-0060,2026-01-13 11:00:00,2026-01-13 17:30:00,Network,High,Resolved,Meera,1,8,6.5
+TKT-0061,2026-03-24 16:00:00,2026-03-24 23:48:00,Software,Medium,Resolved,Diya,4,24,7.8
+TKT-0062,2026-05-08 10:00:00,2026-05-08 19:06:00,Hardware,Low,Resolved,Meera,2,48,9.1
+TKT-0063,2026-02-19 15:00:00,2026-02-20 01:24:00,Hardware,Low,Resolved,Diya,,48,10.4
+TKT-0064,2026-04-03 09:00:00,2026-04-03 20:42:00,Other,Critical,Resolved,Meera,3,4,11.7
+TKT-0065,2026-01-14 14:00:00,2026-01-15 03:00:00,Email,High,Resolved,Diya,1,8,13.0
+TKT-0066,2026-03-25 08:00:00,2026-03-25 22:18:00,Access,Medium,Resolved,Aarav,4,24,14.3
+TKT-0067,2026-05-09 13:00:00,2026-05-10 04:36:00,Network,Low,Resolved,Ishaan,2,48,15.6
+TKT-0068,2026-02-20 18:00:00,2026-02-21 10:54:00,Software,Critical,Resolved,Aarav,5,4,16.9
+TKT-0069,2026-04-04 12:00:00,2026-04-05 06:12:00,Hardware,High,Resolved,Ishaan,3,8,18.2
+TKT-0070,2026-01-15 17:00:00,2026-01-16 12:30:00,Hardware,Medium,Resolved,Aarav,,24,19.5
+TKT-0071,2026-03-26 11:00:00,2026-03-27 07:48:00,Other,Low,Resolved,Ishaan,4,48,20.8
+TKT-0072,2026-05-10 16:00:00,2026-05-11 14:06:00,Email,Low,Resolved,Aarav,2,48,22.1
+TKT-0073,2026-02-21 10:00:00,2026-02-22 09:24:00,Access,Critical,Resolved,Ishaan,5,4,23.4
+TKT-0074,2026-04-05 15:00:00,2026-04-05 15:42:00,Network,High,Resolved,Aarav,3,8,0.7
+TKT-0075,2026-01-16 09:00:00,2026-01-16 11:00:00,Software,Medium,Resolved,Ishaan,1,24,2.0
+TKT-0076,2026-03-27 14:00:00,2026-03-27 17:18:00,Hardware,Low,Resolved,Aarav,4,48,3.3
+TKT-0077,2026-05-11 08:00:00,2026-05-11 12:36:00,Hardware,Critical,Resolved,Kabir,,4,4.6
+TKT-0078,2026-02-22 13:00:00,2026-02-22 18:54:00,Other,High,Resolved,Ananya,5,8,5.9
+TKT-0079,2026-04-06 18:00:00,2026-04-07 01:12:00,Email,Medium,Resolved,Kabir,3,24,7.2
+TKT-0080,2026-01-17 12:00:00,2026-01-17 20:30:00,Access,Low,Resolved,Ananya,1,48,8.5
+TKT-0081,2026-03-01 17:00:00,2026-03-02 02:48:00,Network,Low,Resolved,Kabir,4,48,9.8
+TKT-0082,2026-05-12 11:00:00,2026-05-12 22:06:00,Software,Critical,Resolved,Ananya,2,4,11.1
+TKT-0083,2026-02-23 16:00:00,2026-02-24 04:24:00,Hardware,High,Resolved,Kabir,5,8,12.4
+TKT-0084,2026-04-07 10:00:00,2026-04-07 23:42:00,Hardware,Medium,Resolved,Ananya,,24,13.7
+TKT-0085,2026-01-18 15:00:00,2026-01-19 06:00:00,Other,Low,Resolved,Kabir,1,48,15.0
+TKT-0086,2026-03-02 09:00:00,2026-03-03 01:18:00,Email,Critical,Resolved,Ananya,4,4,16.3
+TKT-0087,2026-05-13 14:00:00,2026-05-14 07:36:00,Access,High,Resolved,Kabir,2,8,17.6
+TKT-0088,2026-02-24 08:00:00,2026-02-25 02:54:00,Network,Medium,Resolved,Diya,5,24,18.9
+TKT-0089,2026-04-08 13:00:00,2026-04-09 09:12:00,Software,Low,Resolved,Meera,3,48,20.2
+TKT-0090,2026-01-19 18:00:00,2026-01-20 15:30:00,Hardware,Low,Resolved,Diya,1,48,21.5
+TKT-0091,2026-03-03 12:00:00,2026-03-04 10:48:00,Hardware,Critical,Resolved,Meera,,4,22.8
+TKT-0092,2026-05-14 17:00:00,2026-05-15 17:06:00,Other,High,Resolved,Diya,2,8,24.1
+TKT-0093,2026-02-25 11:00:00,2026-02-25 12:24:00,Email,Medium,Resolved,Meera,5,24,1.4
+TKT-0094,2026-04-09 16:00:00,2026-04-09 18:42:00,Access,Low,Resolved,Diya,3,48,2.7
+TKT-0095,2026-01-20 10:00:00,2026-01-20 14:00:00,Network,Critical,Resolved,Meera,1,4,4.0
+TKT-0096,2026-03-04 15:00:00,,Software,High,Open,Diya,,8,
+TKT-0097,2026-05-15 09:00:00,,Hardware,Medium,Open,Meera,,24,
+TKT-0098,2026-02-26 14:00:00,,Hardware,Low,Open,Diya,,48,
+TKT-0099,2026-04-10 08:00:00,,Other,Low,Open,Aarav,,48,
+TKT-0100,2026-01-21 13:00:00,,Email,Critical,Open,Ishaan,,4,
+TKT-0101,2026-03-05 18:00:00,,Access,High,Open,Aarav,,8,
+TKT-0102,2026-05-16 12:00:00,,Network,Medium,Open,Ishaan,,24,
+TKT-0103,2026-02-27 17:00:00,,Software,Low,Open,Aarav,,48,
+TKT-0104,2026-04-11 11:00:00,,Hardware,Critical,Open,Ishaan,,4,
+TKT-0105,2026-01-22 16:00:00,,Hardware,High,Open,Aarav,,8,
+TKT-0106,2026-03-06 10:00:00,,Other,Medium,Open,Ishaan,,24,
+TKT-0107,2026-05-17 15:00:00,,Email,Low,Open,Aarav,,48,
+TKT-0108,2026-02-01 09:00:00,,Access,Low,Open,Ishaan,,48,
+TKT-0109,2026-04-12 14:00:00,,Network,Critical,Open,Aarav,,4,
+TKT-0110,2026-01-23 08:00:00,,Software,High,In Progress,Kabir,,8,
+TKT-0111,2026-03-07 13:00:00,,Hardware,Medium,In Progress,Ananya,,24,
+TKT-0112,2026-05-18 18:00:00,,Hardware,Low,In Progress,Kabir,,48,
+TKT-0113,2026-02-02 12:00:00,,Other,Critical,In Progress,Ananya,,4,
+TKT-0114,2026-04-13 17:00:00,,Email,High,In Progress,Kabir,,8,
+TKT-0115,2026-01-24 11:00:00,,Access,Medium,In Progress,Ananya,,24,
+TKT-0116,2026-03-08 16:00:00,,Network,Low,In Progress,Kabir,,48,
+TKT-0117,2026-05-19 10:00:00,,Software,Low,In Progress,Ananya,,48,
+TKT-0118,2026-02-03 15:00:00,,Hardware,Critical,In Progress,Kabir,,4,
+TKT-0119,2026-04-14 09:00:00,,Hardware,High,In Progress,Ananya,,8,
+TKT-0120,2026-01-25 14:00:00,,Other,Medium,In Progress,Kabir,,24,
+TKT-0121,2026-03-09 08:00:00,,Email,Low,In Progress,Diya,,48,
+TKT-0122,2026-05-20 13:00:00,,Access,Critical,In Progress,Meera,,4,
+TKT-0123,2026-02-04 18:00:00,,Network,High,In Progress,Diya,,8,
+TKT-0124,2026-04-15 12:00:00,,Software,Medium,In Progress,Meera,,24,
+TKT-0125,2026-01-26 17:00:00,,Hardware,Low,In Progress,Diya,,48,
+TKT-0126,2026-03-10 11:00:00,,Hardware,Low,In Progress,Meera,,48,
+TKT-0127,2026-05-21 16:00:00,,Other,Critical,In Progress,Diya,,4,
+TKT-0128,2026-02-05 10:00:00,,Email,High,In Progress,Meera,,8,
+TKT-0129,2026-04-16 15:00:00,,Access,Medium,In Progress,Diya,,24,
+TKT-0130,2026-01-27 09:00:00,,Network,Low,In Progress,Meera,,48,
+TKT-0131,2026-03-11 14:00:00,,Software,Critical,In Progress,Diya,,4,
+TKT-0132,2026-05-22 08:00:00,,Hardware,High,In Progress,Aarav,,8,
+TKT-0133,2026-02-06 13:00:00,,Hardware,Medium,In Progress,Ishaan,,24,
+TKT-0134,2026-04-17 18:00:00,,Other,Low,In Progress,Aarav,,48,
+TKT-0135,2026-01-01 12:00:00,,Email,Low,In Progress,Ishaan,,48,
+TKT-0136,2026-03-12 17:00:00,2026-03-13 02:18:00,Access,Critical,Reopened,Aarav,4,4,9.3
+TKT-0137,2026-05-23 11:00:00,2026-05-23 21:36:00,Network,High,Reopened,Ishaan,2,8,10.6
+TKT-0138,2026-02-07 16:00:00,2026-02-08 03:54:00,Software,Medium,Reopened,Aarav,5,24,11.9
+TKT-0139,2026-04-18 10:00:00,2026-04-18 23:12:00,Hardware,Low,Reopened,Ishaan,3,48,13.2
+TKT-0140,2026-01-02 15:00:00,2026-01-03 05:30:00,Hardware,Critical,Reopened,Aarav,,4,14.5
+TKT-0141,2026-03-13 09:00:00,2026-03-14 00:48:00,Other,High,Reopened,Ishaan,4,8,15.8
+TKT-0142,2026-05-24 14:00:00,2026-05-25 07:06:00,Email,Medium,Reopened,Aarav,2,24,17.1
+TKT-0143,2026-02-08 08:00:00,2026-02-09 02:24:00,Access,Low,Reopened,Kabir,5,48,18.4
+TKT-0144,2026-04-19 13:00:00,2026-04-20 08:42:00,Network,Low,Reopened,Ananya,3,48,19.7
+TKT-0145,2026-01-03 18:00:00,2026-01-04 15:00:00,Software,Critical,Reopened,Kabir,1,4,21.0
+TKT-0146,2026-03-14 12:00:00,2026-03-15 10:18:00,Hardware,High,Reopened,Ananya,4,8,22.3
+TKT-0147,2026-05-25 17:00:00,2026-05-26 16:36:00,Hardware,Medium,Reopened,Kabir,,24,23.6
+TKT-0148,2026-02-09 11:00:00,2026-02-09 11:54:00,Other,Low,Reopened,Ananya,5,48,0.9
+TKT-0149,2026-04-20 16:00:00,2026-04-20 18:12:00,Email,Critical,Reopened,Kabir,3,4,2.2
+TKT-0150,2026-01-04 10:00:00,2026-01-04 13:30:00,Access,High,Reopened,Ananya,1,8,3.5
